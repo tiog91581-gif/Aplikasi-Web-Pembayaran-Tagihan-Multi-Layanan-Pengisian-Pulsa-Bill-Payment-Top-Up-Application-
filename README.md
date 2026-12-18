@@ -82,7 +82,38 @@ Karena aplikasi ini berjalan 100% di sisi klien tanpa backend:
 2. Jalankan *local static server* (misalnya VS Code Live Server atau `npx serve .` / `python -m http.server 8080`).
 
 ---
+## Dokumentasi Tampilan Aplikasi BayarKita
 
+Berikut merupakan dokumentasi tampilan dan fitur aplikasi BayarKita:
+
+### 1. Halaman Bantuan
+![Halaman Bantuan](assets/images/bantuan.png)
+
+### 2. Halaman Pembayaran Tagihan
+![Pembayaran Tagihan](assets/images/bayar_tagihan.png)
+
+### 3. Dashboard Aplikasi
+![Dashboard](assets/images/dhasboard.png)
+
+### 4. Halaman Profil
+![Profil Pengguna](assets/images/profil.png)
+
+### 5. Halaman Pulsa dan Paket Data
+![Pulsa dan Paket Data](assets/images/pulsa_data.png)
+
+### 6. Riwayat Transaksi
+![Riwayat Transaksi](assets/images/riwayat.png)
+
+### 7. Halaman Pembayaran SPP
+![Pembayaran SPP](assets/images/SPP.png)
+
+---
+
+## Video Simulasi Aplikasi
+
+Video berikut menampilkan simulasi penggunaan aplikasi BayarKita.
+
+[Klik di sini untuk melihat Video Simulasi Aplikasi](https://youtu.be/8aE1-XBk-GY)
 ## Panduan Singkat Video Tutorial (Maks. 5 Menit)
 
 1. **00:00 – 00:45:** Perkenalan BayarKita, tampilan Dashboard responsif (Desktop & Mobile), saldo simulasi, dan toggle Dark/Light mode.
@@ -90,3 +121,4 @@ Karena aplikasi ini berjalan 100% di sisi klien tanpa backend:
 3. **01:45 – 03:00:** Demo Fitur Unggulan Biaya Kuliah/SPP menggunakan NIM `202310001001` (multi-select cicilan) serta pencarian Kode Tagihan `986248962486438`.
 4. **03:00 – 04:00:** Demo Isi Pulsa & Paket Data (auto-detect operator dari nomor `0812...`, nominal custom, dan pembayaran).
 5. **04:00 – 05:00:** Demo Riwayat Transaksi (`localStorage`), grafik pengeluaran, filter pencarian, cetak ulang struk, dan ekspor CSV.
+
